@@ -8,7 +8,7 @@ public class App {
 		}
 	
 	static void mostrarMensaje() {
-		System.out.println("Bienvenido a la aplicación");
+		System.out.println("Bienvenido a MensajeGit");
 		}
 
 	static void despedirse() {
